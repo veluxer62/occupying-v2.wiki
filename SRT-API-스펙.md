@@ -253,8 +253,8 @@ curl --request POST \
 
 - `dptDt`: 출발일
 - `dptTm`: 출발시간
-- `arvRsStnCd`: 도착지 코드
-- `dptRsStnCd`: 출발지 코드
+- `arvRsStnCd`: 도착지 코드 ([열차 역 코드 참고](#코드))
+- `dptRsStnCd`: 출발지 코드 ([열차 역 코드 참고](#코드))
 
 <details>
 <summary>Reponse</summary>
@@ -1375,6 +1375,24 @@ curl --request POST \
   --data psrmClCd1=1
 ```
 
+### Parameter
+
+- `stlbTrnClsfCd1`: 열차 코드 ([열차 코드 참고](#코드))
+- `dptDt1`: 출발일
+- `dptTm1`: 출발시간
+- `runDt1`: 운행일
+- `trnNo1`: 열차번호
+- `dptRsStnCd1`: 출발 기차역 코드 ([열차 역 코드 참고](#코드))
+- `dptRsStnCdNm1`: 출발 기차역 명 ([열차 역 코드 참고](#코드))
+- `arvRsStnCd1`: 도착 기차역 코드 ([열차 역 코드 참고](#코드))
+- `arvRsStnCdNm1`: 도착 기차역 명 ([열차 역 코드 참고](#코드))
+- `totPrnb`: 전체 예약 좌석 수
+- `psgGridcnt`: 승객 그리드 수(?)
+- `psgTpCd`: 승객 유형 ([승객 유형 참고](#코드))
+- `psgInfoPerPrnb`: 예약 좌석 수
+- `locSeatAttCd`: 좌석 유형 ([자리 코드 참고](#코드))
+- `psrmClCd`: 객실 유형 ([객실 유형 참고](#코드))
+
 <details>
 <summary>Reponse</summary>
 <div>
@@ -1471,7 +1489,9 @@ curl --request POST \
 
 # 코드
 
-## 열차 역 코드
+<details>
+<summary>열차 역 코드</summary>
+<div>
 
 |역이름|코드|
 |:--:|:--:|
@@ -1492,7 +1512,12 @@ curl --request POST \
 |울산(통도사)|0509|
 |부산|0020|
 
-## 열차 코드
+</div>
+</details>
+
+<details>
+<summary>열차 코드</summary>
+<div>
 
 |열차명|코드|
 |:--:|:--:|
@@ -1507,10 +1532,45 @@ curl --request POST \
 |KTX-산천|10|
 |SRT|17|
 
-## 자리 코드
+</div>
+</details>
+
+<details>
+<summary>자리 코드</summary>
+<div>
 
 |자리명|코드|
 |:--:|:--:|
 |일반|000|
 |창가|012|
 |복도|013|
+
+</div>
+</details>
+
+<details>
+<summary>승객 유형</summary>
+<div>
+
+|유형명|코드|
+|:--:|:--:|
+|어른/청소년|1|
+|어린이|5|
+|경로|4|
+|장애 1~3급|2|
+|장애 4~6급|3|
+
+</div>
+</details>
+
+<details>
+<summary>객실 유형</summary>
+<div>
+
+|유형명|코드|
+|:--:|:--:|
+|일반실|1|
+|특실|2|
+
+</div>
+</details>
