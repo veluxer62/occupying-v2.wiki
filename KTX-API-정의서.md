@@ -301,6 +301,8 @@ curl --request POST \
 <summary>Reponse</summary>
 <div>
 
+### 예약성공
+
 ```
 {
   "h_seat_att_disc_flg": "",
@@ -413,6 +415,19 @@ curl --request POST \
   "h_acnt_apv_no": "00000000000"
 }
 ```
+
+### 로그인 되지 않음
+
+```
+{
+  "h_msg_txt": "로그아웃되었습니다. 다시 로그인하여 주십시오.",
+  "h_msg_cd": "P058",
+  "strResult": "FAIL"
+}
+```
+
+</div>
+</details>
 
 </div>
 </details>
