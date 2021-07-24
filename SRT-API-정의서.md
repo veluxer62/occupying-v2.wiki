@@ -12,13 +12,9 @@ curl --request POST \
   --header 'User-Agent: Mozilla/5.0 (Linux; Android 5.1.1; LGM-V300K Build/N2G47H) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/39.0.0.0 Mobile Safari/537.36SRT-APP-Android V.1.0.6' \
   --data auto=Y \
   --data check=Y \
-  --data page=menu \
-  --data deviceKey=- \
-  --data customerYn= \
-  --data login_referer=https://app.srail.or.kr/main/main.do \
   --data srchDvCd=1 \
-  --data srchDvNm=아이디 \
-  --data 'hmpgPwdCphd=비밀번호'
+  --data srchDvNm=<아이디> \
+  --data 'hmpgPwdCphd=<비밀번호>'
 ```
 
 ### Parameter
