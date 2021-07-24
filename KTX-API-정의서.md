@@ -284,8 +284,7 @@ curl --request POST \
   --data txtCompaCnt1=1 \
   --data txtCardCode_1= \
   --data txtCardNo_1= \
-  --data txtCardPw_1= \
-  --data key=로그인KEY
+  --data txtCardPw_1=
 ```
 
 ### Parameter
@@ -295,7 +294,6 @@ curl --request POST \
 - `txtDptTm1`: 출발시간
 - `txtArvRsStnCd1`: 도착역 코드 ([열차 역 코드 참고](#코드))
 - `txtTrnNo1`: 열차번호
-- `key`: 로그인 키
 
 <details>
 <summary>Reponse</summary>
