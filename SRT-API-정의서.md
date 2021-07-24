@@ -90,7 +90,7 @@ curl --request POST \
 
 ```
 {
-  "MSG": "정상적으로 로그인되었습니다.",
+  "MSG": "MSG": "비밀번호 오류입니다.",
   "page": "menu",
   "userMap": {
     "deviceKey": "-",
@@ -140,8 +140,8 @@ curl --request POST \
     "login_auto": "Y"
   },
   "strResult": "FAIL",
-  "msgTxt": "로그인 상태에서는 사용하실수 없습니다.",
-  "RTNCD": "Y"
+  "msgTxt": "입력값 오류",
+  "RTNCD": "N"
 }
 ```
 </div>
