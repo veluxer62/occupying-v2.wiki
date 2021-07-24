@@ -259,25 +259,23 @@ curl --request POST \
 curl --request POST \
   --url https://smart.letskorail.com/classes/com.korail.mobile.certification.TicketReservation \
   --header 'Content-Type: application/x-www-form-urlencoded' \
-  --cookie 'WMONID=sg_b3c9Cew0; JSESSIONID=1PJBrKSy1Qwunl821RdNBHkD1WIozjjiggAXtOir6FtDn06IJ3V3hNcf6qkXXG86' \
+  --cookie 'WMONID=sg_b3c9Cew0; JSESSIONID=<로그인 TOKEN>' \
   --data Device=AD \
   --data txtSeatAttCd1=000 \
   --data txtSeatAttCd2=000 \
   --data txtSeatAttCd3=000 \
   --data txtSeatAttCd4=015 \
-  --data txtSeatAttCd5=000 \
   --data txtStndFlg=N \
   --data txtJrnyCnt=1 \
   --data txtJrnySqno1=001 \
   --data txtJrnyTpCd1=11 \
   --data txtTotPsgCnt=1 \
   --data txtDptRsStnCd1=0001 \
-  --data txtDptDt1=20210701 \
-  --data txtDptTm1=070000 \
+  --data txtDptDt1=20210730 \
+  --data txtDptTm1=080000 \
   --data txtArvRsStnCd1=0020 \
-  --data txtTrnNo1=009 \
+  --data txtTrnNo1=015 \
   --data txtTrnClsfCd1=00 \
-  --data txtPsrmClCd1=1 \
   --data txtTrnGpCd1=100 \
   --data txtPsgTpCd1=1 \
   --data txtDiscKndCd1=000 \
