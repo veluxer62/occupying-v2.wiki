@@ -8,7 +8,6 @@
 curl --request POST \
   --url https://smart.letskorail.com/classes/com.korail.mobile.login.Login \
   --header 'Content-Type: application/x-www-form-urlencoded' \
-  --cookie 'WMONID=sg_b3c9Cew0; JSESSIONID=O0p7XUmrOf1CVC95KqkUpHEVbcpZW1zkg0sfvOifa01MSI2lJnPlxAv6UQi6eYD7' \
   --data Device=AD \
   --data txtInputFlg=2 \
   --data txtMemberNo=아이디 \
@@ -95,8 +94,7 @@ curl --request POST \
 ```
 curl --request GET \
   --url https://smart.letskorail.com/classes/com.korail.mobile.common.Logout \
-  --header 'Content-Type: application/x-www-form-urlencoded' \
-  --cookie 'WMONID=sg_b3c9Cew0; JSESSIONID=1PJBrKSy1Qwunl821RdNBHkD1WIozjjiggAXtOir6FtDn06IJ3V3hNcf6qkXXG86'
+  --header 'Content-Type: application/x-www-form-urlencoded'
 ```
 
 ## 열차조회
@@ -107,7 +105,6 @@ curl --request GET \
 curl --request POST \
   --url https://smart.letskorail.com/classes/com.korail.mobile.seatMovie.ScheduleView \
   --header 'Content-Type: application/x-www-form-urlencoded' \
-  --cookie 'WMONID=sg_b3c9Cew0; JSESSIONID=1PJBrKSy1Qwunl821RdNBHkD1WIozjjiggAXtOir6FtDn06IJ3V3hNcf6qkXXG86' \
   --data Device=AD \
   --data Version=190617001 \
   --data radJobId=1 \
