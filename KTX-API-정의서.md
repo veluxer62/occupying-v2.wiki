@@ -281,10 +281,7 @@ curl --request POST \
   --data txtTrnGpCd1=100 \
   --data txtPsgTpCd1=1 \
   --data txtDiscKndCd1=000 \
-  --data txtCompaCnt1=1 \
-  --data txtCardCode_1= \
-  --data txtCardNo_1= \
-  --data txtCardPw_1=
+  --data txtCompaCnt1=1
 ```
 
 ### Parameter
