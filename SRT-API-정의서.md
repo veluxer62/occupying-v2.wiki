@@ -553,6 +553,9 @@ curl --request POST \
 <summary>Reponse</summary>
 <div>
 
+
+### 예약 성공
+
 ```
 {
   "payListMap": [],
@@ -637,6 +640,51 @@ curl --request POST \
       "seatFare": 0
     }
   ]
+}
+```
+
+### 예약 실패
+
+```
+{
+  "payListMap": null,
+  "reservListMap": null,
+  "resultMap": [
+    {
+      "msgCd": "S111",
+      "strResult": "FAIL",
+      "msgTxt": "로그인 후 사용하십시요."
+    }
+  ],
+  "commandMap": {
+    "reserveType": "11",
+    "jobId": "1101",
+    "jrnyCnt": "1",
+    "jrnyTpCd": "11",
+    "jrnySqno1": "001",
+    "stndFlg": "N",
+    "trnGpCd1": "300",
+    "stlbTrnClsfCd1": "17",
+    "dptDt1": "20210730",
+    "dptTm1": "053000",
+    "runDt1": "20210730",
+    "trnNo1": "00301",
+    "dptRsStnCd1": "0551",
+    "dptRsStnCdNm1": "수서",
+    "arvRsStnCd1": "0020",
+    "arvRsStnCdNm1": "부산",
+    "totPrnb": "1",
+    "psgGridcnt": "1",
+    "psgTpCd1": "1",
+    "psgInfoPerPrnb1": "1",
+    "locSeatAttCd1": "000",
+    "rqSeatAttCd1": "015",
+    "dirSeatAttCd1": "009",
+    "smkSeatAttCd1": "000",
+    "etcSeatAttCd1": "000",
+    "psrmClCd1": "1"
+  },
+  "trainListMap": null
 }
 ```
 
